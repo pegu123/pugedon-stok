@@ -1,0 +1,2 @@
+# pugedon-stok
+stok takip
